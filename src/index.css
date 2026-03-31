@@ -1,0 +1,50 @@
+@tailwind base;
+@tailwind components;
+@tailwind utilities;
+
+body {
+  margin: 0;
+  font-family: -apple-system, BlinkMacSystemFont, 'Segoe UI', 'Roboto', 'Oxygen',
+    'Ubuntu', 'Cantarell', 'Fira Sans', 'Droid Sans', 'Helvetica Neue',
+    sans-serif;
+  -webkit-font-smoothing: antialiased;
+  -moz-osx-font-smoothing: grayscale;
+}
+
+code {
+  font-family: source-code-pro, Menlo, Monaco, Consolas, 'Courier New',
+    monospace;
+}
+
+/* 自定义样式 */
+.platform-tab-taobao {
+  @apply border-platform-taobao text-platform-taobao;
+}
+
+.platform-tab-douyin {
+  @apply border-platform-douyin text-platform-douyin;
+}
+
+.platform-tab-xiaohongshu {
+  @apply border-platform-xiaohongshu text-platform-xiaohongshu;
+}
+
+.platform-tab-wechat {
+  @apply border-platform-wechat text-platform-wechat;
+}
+
+.platform-bg-taobao {
+  @apply bg-platform-taobao;
+}
+
+.platform-bg-douyin {
+  @apply bg-platform-douyin;
+}
+
+.platform-bg-xiaohongshu {
+  @apply bg-platform-xiaohongshu;
+}
+
+.platform-bg-wechat {
+  @apply bg-platform-wechat;
+}
